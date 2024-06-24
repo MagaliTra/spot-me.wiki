@@ -41,3 +41,22 @@ Le projet Spot-me permet de géolocaliser des évènements, des bons plans, des 
 | **Latitude** | Décimal | 9,6 | Oui | 48.78787978 |
 | **Longitude** | Décimal | 9,6 | Oui | 2.285667 |
 
+### Modèle Conceptuel des Données (MCD)
+<img width="272" alt="modele-conceptuel" src="https://github.com/MagaliTra/spot-me/assets/111710154/1913d285-97a6-4973-b0cf-323612ce7277">
+
+### Modèle logique des données Relationnelles (MLD-R)
+<img width="263" alt="modele_logique-des_donnees_relationnelles" src="https://github.com/MagaliTra/spot-me/assets/111710154/6272c254-fafb-4b35-b32a-153ee4547315">
+
+### Modèle physique des données (MPD)
+
+```
+CREATE TABLE t_spots(
+   spot_name VARCHAR(200),
+   spot_lat DECIMAL(9,6),
+   Spot_lng DECIMAL(9,6),
+   spot_desc VARCHAR(2000),
+   spot_img VARCHAR(60),
+   CONSTRAINT t_spots_pkey PRIMARY KEY(spot_name, spot_lat, Spot_lng)
+);
+
+```
