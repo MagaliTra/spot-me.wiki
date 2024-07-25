@@ -41,6 +41,14 @@ Le projet Spot-me permet de géolocaliser des évènements, des bons plans, des 
 | **Latitude** | Décimal | 9,6 | Oui | 48.78787978 |
 | **Longitude** | Décimal | 9,6 | Oui | 2.285667 |
 
+
+### Entité : catégorie 
+
+| Attribut | Type | Longueur/précision | Obligatoire | Exemple |
+| -------- | ---- |------------------- | ----------- |---------|
+|**Nom** | Texte | 200 | Oui | Restaurant |cinéma, bar |
+
+
 ### Modèle Conceptuel des Données (MCD)
 <img width="272" alt="modele-conceptuel" src="https://github.com/MagaliTra/spot-me/assets/111710154/1913d285-97a6-4973-b0cf-323612ce7277">
 
