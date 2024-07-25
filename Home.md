@@ -73,6 +73,17 @@ CREATE TABLE t_spots(
 ### Script DDL de mise en place de la base de données
 
 ```
+
+CREATE TABLE categories(
+    category_name VARCHAR(100),
+    CONSTRAINT t_categories_pkey PRIMARY KEY(category_name),
+    CONSTRAINT t_categories_pkey PRIMARY KEY(category_name)
+
+)CREATE TABLE categories(
+    category_name VARCHAR(100),
+    CONSTRAINT t_categories_pkey PRIMARY KEY(category_name),
+
+);
 DROP TABLE IF EXISTS t_spots;
 
 CREATE TABLE t_spots(
@@ -83,7 +94,7 @@ CREATE TABLE t_spots(
     spot_desc VARCHAR(2000),
     spot_img VARCHAR(41),
     CONSTRAINT t_spots_pkey PRIMARY KEY(id_spot),
-    CONSTRAINT t_spots_ukey UNIQUE(spot_name, spot_lat, spot_lng)
+    CONSTRAINT t_spots_categories_fkey FOREIGN KEY (category_name) FOREIGN KEY REFERENCES t_categories(category_name)
 );
 
 ```
